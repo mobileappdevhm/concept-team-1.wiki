@@ -18,4 +18,8 @@ Here you can find all information gathered during the concept phase of the CIE A
 
 ## Storyboards:
 
+![](https://raw.githubusercontent.com/mobileappdevhm/concept-team-1/master/storyboards/storyboard-Tobias-Redl.png)
+
+![](https://raw.githubusercontent.com/mobileappdevhm/concept-team-1/master/storyboards/Persona_One.jpg)
+
 [Get all Storyboards here:](https://github.com/mobileappdevhm/concept-team-1/tree/master/storyboards)
