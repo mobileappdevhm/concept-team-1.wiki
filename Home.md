@@ -28,6 +28,6 @@ Here you can find all information gathered during the concept phase of the CIE A
 
 ## Paper Prototypes:
 
-
+![](https://github.com/mobileappdevhm/concept-team-1/blob/master/paper_prototypes/paper_prototype.JPG)
 
 [Get all Paper Prototypes here:](https://github.com/mobileappdevhm/concept-team-1/tree/master/paper_prototypes)
