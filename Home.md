@@ -2,6 +2,9 @@
 
 Here you can find all information gathered during the concept phase of the CIE App in team 1.
 
+Link to our presentation: 
+https://docs.google.com/presentation/d/1gBRubtXPWSulsRAUvmB6b4ho-iO8ZXdqAV5BWdlqqzQ/edit?usp=sharing
+
 ## Personas:
 
 ![](https://raw.githubusercontent.com/mobileappdevhm/concept-team-1/master/personas/persona_000065.png)
